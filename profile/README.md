@@ -29,6 +29,12 @@ TypeScript · React · Zustand · Vite
 | ![Family dinner](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp) | ![Engineer’s workstation](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp) |
 
 
+## Telegram Exam Trainer
+
+A Telegram bot for exam practice based on [nogcoJlHyx’s project](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation). It asks questions from an exam bank, shows sample answers with explanations, and saves progress so learners can revisit mistakes.
+
+[Python fork](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
+
 ## Team
 
 
@@ -67,6 +73,12 @@ TypeScript · React · Zustand · Vite
 | :---: | :---: |
 | ![Семейный ужин](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp) | ![Рабочее место инженера](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp) |
 
+
+## Telegram-тренажёр для подготовки к экзаменам
+
+Бот на основе [проекта nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation). Он задаёт вопросы из экзаменационного банка, показывает эталонные ответы с пояснениями, сохраняет прогресс и помогает повторять ошибки.
+
+[Форк на Python](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
 ## Команда
 
