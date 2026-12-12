@@ -29,9 +29,25 @@ TypeScript · React · Zustand · Vite
 ### Screenshots
 
 
-| Family dinner | Engineer’s workstation |
-| :---: | :---: |
-| ![Family dinner](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp) | ![Engineer’s workstation](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp) |
+**Family dinner**
+
+![Family dinner](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp)
+
+**Career guidance center**
+
+![Career guidance center](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/center/hall.webp)
+
+**Engineer’s workstation**
+
+![Engineer’s workstation](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp)
+
+**Telecom office**
+
+![Telecom office](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-05/office.webp)
+
+**Internship finale**
+
+![Internship finale](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/ending.jpg)
 
 
 ## Telegram Exam Trainer
@@ -79,9 +95,25 @@ TypeScript · React · Zustand · Vite
 ### Кадры из игры
 
 
-| Семейный ужин | Рабочее место инженера |
-| :---: | :---: |
-| ![Семейный ужин](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp) | ![Рабочее место инженера](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp) |
+**Семейный ужин**
+
+![Семейный ужин](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp)
+
+**Центр профориентации**
+
+![Центр профориентации](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/center/hall.webp)
+
+**Рабочее место инженера**
+
+![Рабочее место инженера](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp)
+
+**Офис связи**
+
+![Офис связи](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-05/office.webp)
+
+**Финал стажировки**
+
+![Финал стажировки](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/ending.jpg)
 
 
 ## Telegram-тренажёр для подготовки к экзаменам
