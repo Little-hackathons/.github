@@ -79,7 +79,7 @@ The screenshot shows the start of a session, the first question, and the bot’s
 ## Team
 
 
-[Matvey](https://github.com/DatskiDa) · [nogcoJlHyx](https://github.com/nogcoJlHyx) · [Maxim](https://github.com/pycckuu225)
+[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225)
 
 ## Русская версия
 
@@ -165,6 +165,6 @@ TypeScript · React · Zustand · Vite
 ## Команда
 
 
-[Матвей](https://github.com/DatskiDa) · [nogcoJlHyx](https://github.com/nogcoJlHyx) · [Максим](https://github.com/pycckuu225)
+[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225)
 
 </details>
