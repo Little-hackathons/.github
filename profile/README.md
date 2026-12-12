@@ -10,9 +10,9 @@ We make games for hackathons and educational projects.
 
 A story-driven 2D game about a student trying out telecom engineering. Over three days of an internship, players restore mobile calls, locate a fiber-optic break, and relieve network congestion.
 
-**[Play in your browser](https://little-hackathons.github.io/telecom-intern-mvp/)** · [Source code](https://github.com/Little-hackathons/telecom-intern-mvp) · [Presentation (PDF, Russian)](https://github.com/Little-hackathons/telecom-intern-mvp/blob/HEAD/presentation/za-predelami-vyshki.pdf)
+**[Play in your browser](https://datskida.github.io/telecom-intern-mvp/)** · [Source code](https://github.com/DatskiDa/telecom-intern-mvp) · [Presentation (PDF, Russian)](https://github.com/DatskiDa/telecom-intern-mvp/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
-<a href="https://little-hackathons.github.io/telecom-intern-mvp/"><img src="https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/screenshots/menu.jpg" alt="Beyond the Tower title screen" width="480"></a>
+<a href="https://datskida.github.io/telecom-intern-mvp/"><img src="https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/menu.jpg" alt="Beyond the Tower title screen" width="480"></a>
 
 <details>
 <summary>Gallery · 5 images · contributions</summary>
@@ -28,23 +28,23 @@ TypeScript · React · Zustand · Vite
 
 **Family dinner**
 
-![Family dinner](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/src/assets/dining-room.webp)
+![Family dinner](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp)
 
 **Career guidance center**
 
-![Career guidance center](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/src/assets/center/hall.webp)
+![Career guidance center](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/center/hall.webp)
 
 **Engineer’s workstation**
 
-![Engineer’s workstation](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp)
+![Engineer’s workstation](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp)
 
 **Telecom office**
 
-![Telecom office](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/src/assets/case-05/office.webp)
+![Telecom office](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-05/office.webp)
 
 **Internship finale**
 
-![Internship finale](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/screenshots/ending.jpg)
+![Internship finale](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/ending.jpg)
 
 </details>
 
@@ -54,7 +54,7 @@ TypeScript · React · Zustand · Vite
 
 A Telegram bot that lets students practice with an exam question bank and review mistakes in the same chat.
 
-[Original by nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Python fork by DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port by DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
+[Original by nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Python fork by DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port by DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
 <a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Telegram chat showing an exam question, an incorrect answer, and the bot’s explanation" width="480"></a>
 
@@ -96,9 +96,9 @@ The screenshot shows the start of a session, the first question, and the bot’s
 
 Сюжетная 2D-игра о школьнике, который пробует себя в роли инженера связи. За три дня стажировки игрок восстанавливает мобильные звонки, ищет обрыв оптоволокна и разгружает перегруженный канал.
 
-**[Играть в браузере](https://little-hackathons.github.io/telecom-intern-mvp/)** · [Исходный код](https://github.com/Little-hackathons/telecom-intern-mvp) · [Презентация PDF](https://github.com/Little-hackathons/telecom-intern-mvp/blob/HEAD/presentation/za-predelami-vyshki.pdf)
+**[Играть в браузере](https://datskida.github.io/telecom-intern-mvp/)** · [Исходный код](https://github.com/DatskiDa/telecom-intern-mvp) · [Презентация PDF](https://github.com/DatskiDa/telecom-intern-mvp/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
-<a href="https://little-hackathons.github.io/telecom-intern-mvp/"><img src="https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/screenshots/menu.jpg" alt="Главное меню игры «За пределами вышки»" width="480"></a>
+<a href="https://datskida.github.io/telecom-intern-mvp/"><img src="https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/menu.jpg" alt="Главное меню игры «За пределами вышки»" width="480"></a>
 
 <details>
 <summary>Галерея · 5 кадров · вклад участников</summary>
@@ -114,23 +114,23 @@ TypeScript · React · Zustand · Vite
 
 **Семейный ужин**
 
-![Семейный ужин](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/src/assets/dining-room.webp)
+![Семейный ужин](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp)
 
 **Центр профориентации**
 
-![Центр профориентации](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/src/assets/center/hall.webp)
+![Центр профориентации](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/center/hall.webp)
 
 **Рабочее место инженера**
 
-![Рабочее место инженера](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp)
+![Рабочее место инженера](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp)
 
 **Офис связи**
 
-![Офис связи](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/src/assets/case-05/office.webp)
+![Офис связи](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-05/office.webp)
 
 **Финал стажировки**
 
-![Финал стажировки](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-mvp/HEAD/screenshots/ending.jpg)
+![Финал стажировки](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/ending.jpg)
 
 </details>
 
@@ -140,7 +140,7 @@ TypeScript · React · Zustand · Vite
 
 Бот помогает тренироваться на экзаменационных вопросах и разбирать ошибки прямо в Telegram.
 
-[Оригинал от nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Форк на Python от DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust от DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
+[Оригинал от nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Форк на Python от DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust от DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
 <a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Диалог в Telegram с экзаменационным вопросом, неверным ответом и пояснением бота" width="480"></a>
 
