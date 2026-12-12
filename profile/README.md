@@ -52,9 +52,21 @@ TypeScript · React · Zustand · Vite
 
 ## Telegram Exam Trainer
 
-A Telegram bot for exam practice based on [nogcoJlHyx’s project](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation). It asks questions from an exam bank, shows sample answers with explanations, and saves progress so learners can revisit mistakes.
+A Telegram bot that lets students practice with an exam question bank and review mistakes in the same chat.
 
-[Python fork](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
+1. Start a session with `/exam` and answer each question in chat.
+2. The bot checks multiple-choice and simple numeric answers against rules. It uses a local language model through Ollama to assess written answers against the question’s criteria.
+3. After each answer, the bot shows the result, a model answer, and an explanation. At the end, it shows the session score.
+
+The Python fork and Rust port save progress in SQLite. Use `/resume` to continue a session, `/mistakes` to revisit missed questions, or `/retry` to resubmit a saved answer if the checker was unavailable. The Rust port can use the Python version’s question bank and progress database.
+
+[Original by nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Python fork by DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port by DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
+
+### Demo in Telegram
+
+The screenshot shows the start of a session, the first question, and the bot’s explanation after an incorrect answer.
+
+![Telegram chat showing an exam question, an incorrect answer, and the bot’s explanation](https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png)
 
 ## Team
 
@@ -118,9 +130,21 @@ TypeScript · React · Zustand · Vite
 
 ## Telegram-тренажёр для подготовки к экзаменам
 
-Бот на основе [проекта nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation). Он задаёт вопросы из экзаменационного банка, показывает эталонные ответы с пояснениями, сохраняет прогресс и помогает повторять ошибки.
+Бот помогает тренироваться на экзаменационных вопросах и разбирать ошибки прямо в Telegram.
 
-[Форк на Python](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
+1. Запускаешь тренировку командой `/exam` и отвечаешь на вопросы сообщениями в чате.
+2. Бот проверяет варианты ответа и простые числовые ответы по правилам. Развёрнутые ответы оценивает по критериям задания с помощью локальной языковой модели в Ollama.
+3. После каждого ответа бот показывает результат, эталон и пояснение. В конце тренировки подводит итог.
+
+В Python-форке и Rust-порте прогресс хранится в SQLite. Команда `/resume` продолжает тренировку, `/mistakes` помогает повторить вопросы с ошибками, а `/retry` повторно отправляет сохранённый ответ на проверку после сбоя. Rust-порт может использовать банк вопросов и базу прогресса из Python-версии.
+
+[Оригинал от nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Форк на Python от DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust от DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
+
+### Как выглядит диалог
+
+На скриншоте видно начало тренировки, первый вопрос и пояснение бота после неверного ответа.
+
+![Диалог в Telegram с экзаменационным вопросом, неверным ответом и пояснением бота](https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png)
 
 ## Команда
 
