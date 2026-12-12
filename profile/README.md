@@ -17,6 +17,11 @@ A story-driven 2D game about a student trying out telecom engineering. Over thre
 
 **[Play in your browser](https://datskida.github.io/telecom-intern-mvp/)** · [Source code](https://github.com/DatskiDa/telecom-intern-mvp) · [Presentation (PDF, Russian)](https://github.com/DatskiDa/telecom-intern-mvp/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
+### Contributions
+
+- [Matvey](https://github.com/DatskiDa) and [Maxim](https://github.com/pycckuu225) developed the game and wrote the code together.
+- [nogcoJlHyx](https://github.com/nogcoJlHyx) wrote the story and documented the game concept and all its mechanics.
+
 
 TypeScript · React · Zustand · Vite
 
@@ -38,7 +43,7 @@ A Telegram bot for exam practice based on [nogcoJlHyx’s project](https://githu
 ## Team
 
 
-- [Matvey (@DatskiDa)](https://github.com/DatskiDa) — game development.
+[Matvey](https://github.com/DatskiDa) · [nogcoJlHyx](https://github.com/nogcoJlHyx) · [Maxim](https://github.com/pycckuu225)
 
 ## Русская версия
 
@@ -62,6 +67,11 @@ A Telegram bot for exam practice based on [nogcoJlHyx’s project](https://githu
 
 **[Играть в браузере](https://datskida.github.io/telecom-intern-mvp/)** · [Исходный код](https://github.com/DatskiDa/telecom-intern-mvp) · [Презентация PDF](https://github.com/DatskiDa/telecom-intern-mvp/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
+### Кто что сделал
+
+- [Матвей](https://github.com/DatskiDa) и [Максим](https://github.com/pycckuu225) вместе разрабатывали игру и писали код.
+- [nogcoJlHyx](https://github.com/nogcoJlHyx) написал сценарий и описал концепцию игры и все её механики.
+
 
 TypeScript · React · Zustand · Vite
 
@@ -83,6 +93,6 @@ TypeScript · React · Zustand · Vite
 ## Команда
 
 
-- [Матвей (@DatskiDa)](https://github.com/DatskiDa) — разработка игры.
+[Матвей](https://github.com/DatskiDa) · [nogcoJlHyx](https://github.com/nogcoJlHyx) · [Максим](https://github.com/pycckuu225)
 
 </details>
