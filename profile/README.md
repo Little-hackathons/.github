@@ -10,12 +10,20 @@ We build games for hackathons and tools for learning. Our projects include a bro
 
 A story-driven 2D game about a student trying out telecom engineering. Over three days of an internship, players restore mobile calls, locate a fiber-optic break, and relieve network congestion.
 
-**[Play in your browser](https://datskida.github.io/telecom-intern-mvp/)** · [Source code](https://github.com/DatskiDa/telecom-intern-mvp) · [Presentation (PDF, Russian)](https://github.com/DatskiDa/telecom-intern-mvp/blob/HEAD/presentation/za-predelami-vyshki.pdf)
+**[Play in your browser](https://datskida.github.io/telecom-intern-release-beta/)** · [Source code](https://github.com/DatskiDa/telecom-intern-release-beta) · [Presentation (PDF, Russian)](https://github.com/DatskiDa/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
-<a href="https://datskida.github.io/telecom-intern-mvp/"><img src="https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/menu.jpg" alt="Beyond the Tower title screen" width="480"></a>
+### Screenshots
+
+| Main menu | Family dinner |
+| :---: | :---: |
+| ![Main menu](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Family dinner](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/dining-room.webp) |
+| **Career guidance center** | **Engineer’s workstation** |
+| ![Career guidance center](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/center/hall.webp) | ![Engineer’s workstation](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
+| **Telecom office** | **Internship finale** |
+| ![Telecom office](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Internship finale](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/screenshots/ending.jpg) |
 
 <details>
-<summary>Gallery · 5 images · contributions</summary>
+<summary>Contributions and tech stack</summary>
 
 ### Contributions
 
@@ -23,28 +31,6 @@ A story-driven 2D game about a student trying out telecom engineering. Over thre
 - [nogcoJlHyx](https://github.com/nogcoJlHyx) wrote the story and documented the game concept and all its mechanics.
 
 TypeScript · React · Zustand · Vite
-
-### Screenshots
-
-**Family dinner**
-
-![Family dinner](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp)
-
-**Career guidance center**
-
-![Career guidance center](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/center/hall.webp)
-
-**Engineer’s workstation**
-
-![Engineer’s workstation](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp)
-
-**Telecom office**
-
-![Telecom office](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-05/office.webp)
-
-**Internship finale**
-
-![Internship finale](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/ending.jpg)
 
 </details>
 
@@ -96,12 +82,20 @@ The screenshot shows the start of a session, the first question, and the bot’s
 
 Сюжетная 2D-игра о школьнике, который пробует себя в роли инженера связи. За три дня стажировки игрок восстанавливает мобильные звонки, ищет обрыв оптоволокна и разгружает перегруженный канал.
 
-**[Играть в браузере](https://datskida.github.io/telecom-intern-mvp/)** · [Исходный код](https://github.com/DatskiDa/telecom-intern-mvp) · [Презентация PDF](https://github.com/DatskiDa/telecom-intern-mvp/blob/HEAD/presentation/za-predelami-vyshki.pdf)
+**[Играть в браузере](https://datskida.github.io/telecom-intern-release-beta/)** · [Исходный код](https://github.com/DatskiDa/telecom-intern-release-beta) · [Презентация PDF](https://github.com/DatskiDa/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
-<a href="https://datskida.github.io/telecom-intern-mvp/"><img src="https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/menu.jpg" alt="Главное меню игры «За пределами вышки»" width="480"></a>
+### Кадры из игры
+
+| Главное меню | Семейный ужин |
+| :---: | :---: |
+| ![Главное меню](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Семейный ужин](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/dining-room.webp) |
+| **Центр профориентации** | **Рабочее место инженера** |
+| ![Центр профориентации](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/center/hall.webp) | ![Рабочее место инженера](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
+| **Офис связи** | **Финал стажировки** |
+| ![Офис связи](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Финал стажировки](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/screenshots/ending.jpg) |
 
 <details>
-<summary>Галерея · 5 кадров · вклад участников</summary>
+<summary>Вклад участников и стек</summary>
 
 ### Кто что сделал
 
@@ -109,28 +103,6 @@ The screenshot shows the start of a session, the first question, and the bot’s
 - [nogcoJlHyx](https://github.com/nogcoJlHyx) написал сценарий и описал концепцию игры и все её механики.
 
 TypeScript · React · Zustand · Vite
-
-### Кадры из игры
-
-**Семейный ужин**
-
-![Семейный ужин](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/dining-room.webp)
-
-**Центр профориентации**
-
-![Центр профориентации](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/center/hall.webp)
-
-**Рабочее место инженера**
-
-![Рабочее место инженера](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-02/workplace.webp)
-
-**Офис связи**
-
-![Офис связи](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/src/assets/case-05/office.webp)
-
-**Финал стажировки**
-
-![Финал стажировки](https://raw.githubusercontent.com/DatskiDa/telecom-intern-mvp/HEAD/screenshots/ending.jpg)
 
 </details>
 
