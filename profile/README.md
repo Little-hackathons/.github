@@ -3,7 +3,7 @@
 [Русская версия](#русская-версия)
 
 
-We make games for hackathons and educational projects.
+We build games for hackathons and tools for learning. Our projects include a browser game about telecom engineering and a Telegram bot for exam practice.
 
 
 ## Beyond the Tower
@@ -79,7 +79,7 @@ The screenshot shows the start of a session, the first question, and the bot’s
 ## Team
 
 
-[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225)
+[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225) · [Sasha](https://github.com/VasinAlexander)
 
 ## Русская версия
 
@@ -89,7 +89,7 @@ The screenshot shows the start of a session, the first question, and the bot’s
 # Little Hackathons
 
 
-Делаем игры для хакатонов и учебных проектов.
+Делаем игры для хакатонов и инструменты для учёбы. Среди наших проектов — браузерная игра о работе инженера связи и Telegram-бот для подготовки к экзаменам.
 
 
 ## За пределами вышки
@@ -165,6 +165,6 @@ TypeScript · React · Zustand · Vite
 ## Команда
 
 
-[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225)
+[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225) · [Саша](https://github.com/VasinAlexander)
 
 </details>
