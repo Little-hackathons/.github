@@ -10,17 +10,17 @@ We build games for hackathons and tools for learning. Our projects include a bro
 
 A story-driven 2D game about a student trying out telecom engineering. Over three days of an internship, players restore mobile calls, locate a fiber-optic break, and relieve network congestion.
 
-**[Play in your browser](https://datskida.github.io/telecom-intern-release-beta/)** · [Source code](https://github.com/DatskiDa/telecom-intern-release-beta) · [Presentation (PDF, Russian)](https://github.com/DatskiDa/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
+**[Play in your browser](https://little-hackathons.github.io/telecom-intern-release-beta/)** · [Source code](https://github.com/Little-hackathons/telecom-intern-release-beta) · [Presentation (PDF, Russian)](https://github.com/Little-hackathons/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
 ### Screenshots
 
 | Main menu | Family dinner |
 | :---: | :---: |
-| ![Main menu](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Family dinner](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/dining-room.webp) |
+| ![Main menu](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Family dinner](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/dining-room.webp) |
 | **Career guidance center** | **Engineer’s workstation** |
-| ![Career guidance center](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/center/hall.webp) | ![Engineer’s workstation](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
+| ![Career guidance center](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/center/hall.webp) | ![Engineer’s workstation](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
 | **Telecom office** | **Internship finale** |
-| ![Telecom office](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Internship finale](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/screenshots/ending.jpg) |
+| ![Telecom office](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Internship finale](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/ending.jpg) |
 
 <details>
 <summary>Contributions and tech stack</summary>
@@ -82,17 +82,17 @@ The screenshot shows the start of a session, the first question, and the bot’s
 
 Сюжетная 2D-игра о школьнике, который пробует себя в роли инженера связи. За три дня стажировки игрок восстанавливает мобильные звонки, ищет обрыв оптоволокна и разгружает перегруженный канал.
 
-**[Играть в браузере](https://datskida.github.io/telecom-intern-release-beta/)** · [Исходный код](https://github.com/DatskiDa/telecom-intern-release-beta) · [Презентация PDF](https://github.com/DatskiDa/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
+**[Играть в браузере](https://little-hackathons.github.io/telecom-intern-release-beta/)** · [Исходный код](https://github.com/Little-hackathons/telecom-intern-release-beta) · [Презентация PDF](https://github.com/Little-hackathons/telecom-intern-release-beta/blob/HEAD/presentation/za-predelami-vyshki.pdf)
 
 ### Кадры из игры
 
 | Главное меню | Семейный ужин |
 | :---: | :---: |
-| ![Главное меню](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Семейный ужин](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/dining-room.webp) |
+| ![Главное меню](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Семейный ужин](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/dining-room.webp) |
 | **Центр профориентации** | **Рабочее место инженера** |
-| ![Центр профориентации](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/center/hall.webp) | ![Рабочее место инженера](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
+| ![Центр профориентации](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/center/hall.webp) | ![Рабочее место инженера](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
 | **Офис связи** | **Финал стажировки** |
-| ![Офис связи](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Финал стажировки](https://raw.githubusercontent.com/DatskiDa/telecom-intern-release-beta/main/screenshots/ending.jpg) |
+| ![Офис связи](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Финал стажировки](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/ending.jpg) |
 
 <details>
 <summary>Вклад участников и стек</summary>
