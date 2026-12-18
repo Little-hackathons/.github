@@ -72,7 +72,7 @@ Flutter · Dart · Riverpod · go_router · Isar
 
 A Telegram bot that lets students practice with an exam question bank and review mistakes in the same chat.
 
-[Original by nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Python fork by DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port by DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
+[Original by nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Python fork by DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Rust port by DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
 <a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Telegram chat showing an exam question, an incorrect answer, and the bot’s explanation" width="480"></a>
 
@@ -176,7 +176,7 @@ Flutter · Dart · Riverpod · go_router · Isar
 
 Бот помогает тренироваться на экзаменационных вопросах и разбирать ошибки прямо в Telegram.
 
-[Оригинал от nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Форк на Python от DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust от DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust)
+[Оригинал от nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation) · [Форк на Python от DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) · [Порт на Rust от DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust)
 
 <a href="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png"><img src="https://raw.githubusercontent.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation/HEAD/assets/demo.png" alt="Диалог в Telegram с экзаменационным вопросом, неверным ответом и пояснением бота" width="480"></a>
 
