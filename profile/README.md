@@ -16,9 +16,9 @@ A story-driven 2D game about a student trying out telecom engineering. Over thre
 
 | Main menu | Family dinner |
 | :---: | :---: |
-| ![Main menu](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Family dinner](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/dining-room.webp) |
+| ![Main menu](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Family dinner](https://raw.githubusercontent.com/Little-hackathons/.github/main/profile/assets/beyond-dining-room.webp) |
 | **Career guidance center** | **Engineer’s workstation** |
-| ![Career guidance center](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/center/hall.webp) | ![Engineer’s workstation](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
+| ![Career guidance center](https://raw.githubusercontent.com/Little-hackathons/.github/main/profile/assets/beyond-hall.webp) | ![Engineer’s workstation](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
 | **Telecom office** | **Internship finale** |
 | ![Telecom office](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Internship finale](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/ending.jpg) |
 
@@ -120,9 +120,9 @@ The screenshot shows the start of a session, the first question, and the bot’s
 
 | Главное меню | Семейный ужин |
 | :---: | :---: |
-| ![Главное меню](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Семейный ужин](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/dining-room.webp) |
+| ![Главное меню](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/menu.jpg) | ![Семейный ужин](https://raw.githubusercontent.com/Little-hackathons/.github/main/profile/assets/beyond-dining-room.webp) |
 | **Центр профориентации** | **Рабочее место инженера** |
-| ![Центр профориентации](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/center/hall.webp) | ![Рабочее место инженера](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
+| ![Центр профориентации](https://raw.githubusercontent.com/Little-hackathons/.github/main/profile/assets/beyond-hall.webp) | ![Рабочее место инженера](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-02/workplace.webp) |
 | **Офис связи** | **Финал стажировки** |
 | ![Офис связи](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/src/assets/case-05/office.webp) | ![Финал стажировки](https://raw.githubusercontent.com/Little-hackathons/telecom-intern-release-beta/main/screenshots/ending.jpg) |
 
