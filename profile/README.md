@@ -3,7 +3,7 @@
 [Русская версия](#русская-версия)
 
 
-We build games for hackathons and tools for learning. Our projects include a browser game about telecom engineering and a Telegram bot for exam practice.
+We build games for hackathons and tools for learning and everyday productivity. Our projects include a browser game about telecom engineering, an offline personal planner for Windows and Android, and a Telegram bot for exam practice.
 
 
 ## Beyond the Tower
@@ -31,6 +31,38 @@ A story-driven 2D game about a student trying out telecom engineering. Over thre
 - [nogcoJlHyx](https://github.com/nogcoJlHyx) wrote the story and documented the game concept and all its mechanics.
 
 TypeScript · React · Zustand · Vite
+
+</details>
+
+---
+
+## Minder
+
+An offline-first personal planner for Windows and Android that brings daily focus, quick capture, checklists, the Eisenhower matrix, and Kanban boards into one local app—no accounts or cloud required.
+
+**[Download v1.2.0 (Windows & Android)](https://github.com/Little-hackathons/Minder/releases/tag/v1.2.0)** · [Source code](https://github.com/Little-hackathons/Minder) · [Original by VasinAlexander](https://github.com/VasinAlexander/Minder)
+
+### Screenshots
+
+| Home (Windows) | Inbox (Windows) |
+| :---: | :---: |
+| ![Home on Windows](https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/desktop-home.png) | ![Inbox on Windows](https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/desktop-inbox.png) |
+| **Nine Things 1-3-5 (Windows)** | **Eisenhower Matrix (Windows)** |
+| ![Nine Things on Windows](https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/desktop-nine.png) | ![Eisenhower Matrix on Windows](https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/desktop-matrix.png) |
+
+| Home (Android) | Matrix (Android) | Kanban (Android) |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-home.png" width="220" alt="Home on Android"> | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-matrix.png" width="220" alt="Matrix on Android"> | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-kanban.png" width="220" alt="Kanban on Android"> |
+
+<details>
+<summary>Contributions and tech stack</summary>
+
+### Contributions
+
+- [Sasha](https://github.com/VasinAlexander) created the original Minder for Android (architecture, design system, 1-3-5 daily plan, lists, Eisenhower matrix, and Kanban).
+- [Matvey](https://github.com/DatskiDa) built the Windows desktop version, Inbox with global quick capture (`Ctrl+Shift+M`), desktop/mobile UI redesign, and the 1.2.0 release.
+
+Flutter · Dart · Riverpod · go_router · Isar
 
 </details>
 
@@ -75,7 +107,7 @@ The screenshot shows the start of a session, the first question, and the bot’s
 # Little Hackathons
 
 
-Делаем игры для хакатонов и инструменты для учёбы. Среди наших проектов — браузерная игра о работе инженера связи и Telegram-бот для подготовки к экзаменам.
+Делаем игры для хакатонов и полезные инструменты для учёбы и повседневных задач. Среди наших проектов — браузерная игра о работе инженера связи, офлайн-планировщик для Windows и Android и Telegram-бот для подготовки к экзаменам.
 
 
 ## За пределами вышки
@@ -103,6 +135,38 @@ The screenshot shows the start of a session, the first question, and the bot’s
 - [nogcoJlHyx](https://github.com/nogcoJlHyx) написал сценарий и описал концепцию игры и все её механики.
 
 TypeScript · React · Zustand · Vite
+
+</details>
+
+---
+
+## Minder
+
+Личный офлайн-планировщик для Windows и Android: быстрая запись во «Входящие», план дня «Девять дел» (1-3-5), списки с таймингами, матрица Эйзенхауэра и канбан-доски в одном приложении — без аккаунтов и интернета.
+
+**[Скачать v1.2.0 (Windows и Android)](https://github.com/Little-hackathons/Minder/releases/tag/v1.2.0)** · [Исходный код](https://github.com/Little-hackathons/Minder) · [Оригинал от VasinAlexander](https://github.com/VasinAlexander/Minder)
+
+### Скриншоты
+
+| Главная (Windows) | Входящие (Windows) |
+| :---: | :---: |
+| ![Главная на Windows](https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/desktop-home.png) | ![Входящие на Windows](https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/desktop-inbox.png) |
+| **Девять дел 1-3-5 (Windows)** | **Матрица Эйзенхауэра (Windows)** |
+| ![Девять дел на Windows](https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/desktop-nine.png) | ![Матрица на Windows](https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/desktop-matrix.png) |
+
+| Главная (Android) | Матрица (Android) | Канбан (Android) |
+| :---: | :---: | :---: |
+| <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-home.png" width="220" alt="Главная на Android"> | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-matrix.png" width="220" alt="Матрица на Android"> | <img src="https://raw.githubusercontent.com/Little-hackathons/Minder/main/screenshots/mobile-kanban.png" width="220" alt="Канбан на Android"> |
+
+<details>
+<summary>Вклад участников и стек</summary>
+
+### Кто что сделал
+
+- [Саша](https://github.com/VasinAlexander) создал исходный Minder для Android (архитектура, дизайн-система, «Девять дел», списки, матрица Эйзенхауэра и канбан).
+- [Матвей](https://github.com/DatskiDa) сделал версию для Windows, раздел «Входящие» с глобальной быстрой записью (`Ctrl+Shift+M`), редизайн интерфейса и релиз 1.2.0.
+
+Flutter · Dart · Riverpod · go_router · Isar
 
 </details>
 
