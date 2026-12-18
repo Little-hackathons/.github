@@ -97,7 +97,7 @@ The screenshot shows the start of a session, the first question, and the bot’s
 ## Team
 
 
-[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225) · [Sasha](https://github.com/VasinAlexander)
+[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225) · [@VasinAlexander](https://github.com/VasinAlexander)
 
 ## Русская версия
 
@@ -201,6 +201,6 @@ Flutter · Dart · Riverpod · go_router · Isar
 ## Команда
 
 
-[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225) · [Саша](https://github.com/VasinAlexander)
+[@DatskiDa](https://github.com/DatskiDa) · [@nogcoJlHyx](https://github.com/nogcoJlHyx) · [@pycckuu225](https://github.com/pycckuu225) · [@VasinAlexander](https://github.com/VasinAlexander)
 
 </details>
